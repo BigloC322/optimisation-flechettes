@@ -1,6 +1,6 @@
 # Où viser aux fléchettes ?
 
-**Florent Seydoux et Aurélien Roche — Recherche 2**
+**Florent Seydoux et Aurélien Roche - Recherche 2**
 
 Lorsque l’écart-type du lancer vaut 60 mm, le score espéré passe de **10,22** au centre du triple 20 à **12,43** points avec la visée optimisée, soit **+21,6 %**.
 
